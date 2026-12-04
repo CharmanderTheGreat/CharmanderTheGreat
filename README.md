@@ -121,40 +121,60 @@
 <div align="center">
 
 <table align="center" width="100%">
-<tr>
-<td width="33%" valign="top" align="center">
-<img src="./assets/nasa-space-apps-certificate.png" width="100%" alt="NASA Space Apps Challenge 2026 - Galactic Problem Solver"/>
-<br/><b>Galactic Problem Solver</b>
-<br/><sub>NASA Space Apps Challenge 2026</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<img src="./assets/nasa-space-apps-certificate.png" width="100%" alt="NASA Space Apps Challenge 2026 - Galactic Problem Solver"/>
-<br/><b>Galactic Problem Solver</b>
-<br/><sub>NASA Space Apps Challenge 2026</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<img src="" width="100%" alt=""/>
-<br/><b></b>
-<br/><sub></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
-<img src="" width="100%" alt=""/>
-<br/><b></b>
-<br/><sub></sub>
-</td>
-<td width="33%" valign="top" align="center">
-<img src="" width="100%" alt=""/>
-<br/><b></b>
-<br/><sub></sub>
-</td>
-<td width="33%" valign="top" align="center">
-<img src="" width="100%" alt=""/>
-<br/><b></b>
-<br/><sub></sub>
-</td>
-</tr>
+  <tr>
+    <td width="20%" valign="top" align="center">
+      <img src="./assets/nasa-space-apps-certificate.png" height="130" alt="NASA Space Apps Challenge 2026 - Galactic Problem Solver"/>
+      <br/><b>Galactic Problem Solver</b>
+      <br/><sub>NASA Space Apps Challenge 2026</sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="./assets/hackthetruth.jpg" height="130" alt="Hack the Truth: Cybersecurity Seminar - PUP Santa Rosa Campus (Dec 2025)"/>
+      <br/><b>Hack the Truth: Cybersecurity Seminar</b>
+      <br/><sub>PUP Santa Rosa Campus (Dec 2025)</sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+    <td width="20%" valign="top" align="center">
+      <img src="" height="130" alt=""/>
+      <br/><b></b>
+      <br/><sub></sub>
+    </td>
+  </tr>
 </table>
 
 </div>
