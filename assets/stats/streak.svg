@@ -10,7 +10,7 @@
   <rect x="0.5" y="0.5" width="559" height="164" rx="10" fill="#0D1117" stroke="#30363D"/>
 
   <!-- Left: Total Contributions -->
-  <text x="95" y="76" text-anchor="middle" class="num">783</text>
+  <text x="95" y="76" text-anchor="middle" class="num">784</text>
   <text x="95" y="102" text-anchor="middle" class="lbl">Total Contributions</text>
   <text x="95" y="120" text-anchor="middle" class="date">Last 12 Months</text>
 
@@ -27,7 +27,7 @@
   <line x1="370" y1="30" x2="370" y2="135" stroke="#30363D" stroke-width="1"/>
 
   <!-- Right: Longest Streak -->
-  <text x="465" y="76" text-anchor="middle" class="num">113</text>
+  <text x="465" y="76" text-anchor="middle" class="num">114</text>
   <text x="465" y="102" text-anchor="middle" class="lbl">Longest Streak</text>
-  <text x="465" y="120" text-anchor="middle" class="date">Sep 3 - Dec 24</text>
+  <text x="465" y="120" text-anchor="middle" class="date">Sep 3 - Dec 25</text>
 </svg>
